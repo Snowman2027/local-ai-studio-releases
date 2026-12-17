@@ -722,3 +722,7 @@ html:not(.js) .tour-panel[hidden] {
   font-size: 0.875rem;
 }
 .footer-contact a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Words can't be selected, except the contact info and form fields. */
+body { -webkit-user-select: none; user-select: none; }
+.contact-text, .footer-contact, input, textarea { -webkit-user-select: text; user-select: text; }
